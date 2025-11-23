@@ -1,0 +1,20 @@
+/* Aregue todo su codigo personalizado aquí */
+
+
+
+
+
+
+.player-cover-image {
+            ;
+                animation: bga 60s linear infinite;
+                
+              
+            }
+
+            @keyframes bga {
+                50% {
+                    transform: scale(2)
+                }
+            }
+
